@@ -101,8 +101,6 @@ export const lintBase = {
     "unicorn/number-literal-case": "off", // Conflicts with oxfmt
     "unicorn/prefer-global-this": "off",
     "unicorn/prefer-ternary": "off",
-    "vitest/padding-around-all": "off",
-    "vitest/padding-around-expect-groups": "off",
 
     // suspicious
     "react/react-in-jsx-scope": "off",
@@ -182,6 +180,8 @@ export const lintBase = {
         "vitest/prefer-to-be-falsy": "off",
         "vitest/prefer-to-be-truthy": "off",
         "vitest/require-hook": "off", // Lots of false positives
+        "vitest/padding-around-all": "off",
+        "vitest/padding-around-expect-groups": "off",
 
         // more severe levels
         "vitest/max-expects": "off",
