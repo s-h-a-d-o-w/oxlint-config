@@ -101,6 +101,7 @@ export const lintBase = {
     "unicorn/number-literal-case": "off", // Conflicts with oxfmt
     "unicorn/prefer-global-this": "off",
     "unicorn/prefer-ternary": "off",
+    "vitest/padding-around-expect-groups": "off",
 
     // suspicious
     "react/react-in-jsx-scope": "off",
